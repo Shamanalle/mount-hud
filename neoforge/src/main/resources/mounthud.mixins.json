@@ -4,6 +4,8 @@
   "package": "com.kasper.mounthud.neoforge.mixin",
   "compatibilityLevel": "JAVA_21",
   "client": [
+    "AppleSkinMixin",
+    "AppleSkinOverlayMixin",
     "ContainerScreenMixin",
     "HudMixin"
   ],

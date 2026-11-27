@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 *Все заметные изменения проекта описываются в этом файле. Каждая версия описана сначала на английском, затем на русском.*
 
+## [1.1.1] - 2026-11-28
+
+### English
+
+#### Fixed
+- AppleSkin's saturation, exhaustion and food restoration overlays now appear on the hunger bar while riding on NeoForge and Forge.
+
+### Русский
+
+#### Исправлено
+- Насыщение, истощение и предпросмотр восстановления сытости из AppleSkin теперь отображаются на полоске голода верхом на NeoForge и Forge.
+
 ## [1.1.0] - 2026-11-10
 
 ### English

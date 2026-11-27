@@ -64,10 +64,17 @@ public final class HudHook {
             return;
         }
         ForgeIngameGui gui = (ForgeIngameGui) minecraft.gui;
+        if (!gui.shouldDrawSurvivalElements()) {
+            return;
+        }
         int width = event.getWindow().getGuiScaledWidth();
         int height = event.getWindow().getGuiScaledHeight();
         gui.setupOverlayRenderState(true, false);
+        AppleSkinCompat.beforeFood(gui, event.getMatrixStack(), event.getPartialTicks(), width, height);
+        gui.setupOverlayRenderState(true, false);
         gui.renderFood(width, height, event.getMatrixStack());
+        AppleSkinCompat.afterFood(gui, event.getMatrixStack(), event.getPartialTicks(), width, height);
+        gui.setupOverlayRenderState(true, false);
     }
 
     @SubscribeEvent
