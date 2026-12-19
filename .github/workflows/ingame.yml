@@ -122,6 +122,9 @@ jobs:
           bash .github/scripts/net-retry.sh -- ./gradlew :${{ matrix.loader }}:$task --no-daemon \
             -Pminecraft_version=${{ matrix.mc }}
       - name: Start the game
+        env:
+          # Minecraft 26.4+ Vulkan (RenderPearl) skips CPU devices (llvmpipe) unless this property is set.
+          JAVA_TOOL_OPTIONS: -Drenderpearl.vulkan.allowcpudevice=true
         run: |
           # The early loading window of Forge and NeoForge sometimes hangs waiting for the virtual display's GL
           # context; the game window alone is enough. The game is stopped by the timeout, so the exit code means
