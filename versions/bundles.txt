@@ -2,6 +2,6 @@
 # Each release jar from versions/shared-jars.txt becomes a relocated variant inside its loader's bundle,
 # and boot/ starts the variant matching the running loader and Minecraft version.
 
-fabric: 1.16.5 26.3
+fabric: 1.16.5 26.4.1
 forge: 1.17.1 1.20.1
-neoforge: 1.20.5 26.3
+neoforge: 1.20.5 26.4.1

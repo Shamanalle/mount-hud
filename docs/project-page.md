@@ -8,7 +8,7 @@ When you ride a horse, camel, pig or strider, Minecraft hides your hunger bar an
 
 ![Mount hearts above hunger while riding a horse](https://raw.githubusercontent.com/Shamanalle/mount-hud/main/docs/images/above-hunger.png)
 
-Three files cover everything: one for Fabric and Quilt (Minecraft 1.16.5 – 1.21.11 and 26.1 – 26.3, no Fabric API needed), one for Forge 1.17.1 – 1.20.1 (and NeoForge 1.20.1), and one for NeoForge 1.20.5 – 1.21.11 and 26.1 – 26.3.
+Three files cover everything: one for Fabric and Quilt (Minecraft 1.16.5 – 1.21.11 and 26.1 – 26.4.1, no Fabric API needed), one for Forge 1.17.1 – 1.20.1 (and NeoForge 1.20.1), and one for NeoForge 1.20.5 – 1.21.11 and 26.1 – 26.4.1.
 
 [Source and details](https://github.com/Shamanalle/mount-hud) · [Bugs and ideas](https://github.com/Shamanalle/mount-hud/issues)
 
@@ -23,7 +23,7 @@ Three files cover everything: one for Fabric and Quilt (Minecraft 1.16.5 – 1.2
 - **Только на клиенте и совместимо:** работает на любом сервере без установки на сервер и сразу дружит с **AppleSkin** и **Raised**.
 - **Экран настроек с живым предпросмотром:** проверяйте любую раскладку HUD прямо в окне настроек через Mod Menu на Fabric или кнопкой «Настроить» в списке модов на Forge и NeoForge.
 
-Всего три файла: для Fabric и Quilt (Minecraft 1.16.5 – 1.21.11 и 26.1 – 26.3, Fabric API не нужен), для Forge 1.17.1 – 1.20.1 (и NeoForge 1.20.1) и для NeoForge 1.20.5 – 1.21.11 и 26.1 – 26.3.
+Всего три файла: для Fabric и Quilt (Minecraft 1.16.5 – 1.21.11 и 26.1 – 26.4.1, Fabric API не нужен), для Forge 1.17.1 – 1.20.1 (и NeoForge 1.20.1) и для NeoForge 1.20.5 – 1.21.11 и 26.1 – 26.4.1.
 
 [Исходники и подробности](https://github.com/Shamanalle/mount-hud) · [Ошибки и идеи](https://github.com/Shamanalle/mount-hud/issues)
 

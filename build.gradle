@@ -1,11 +1,11 @@
 plugins {
     id 'base'
     // Fabric Loom remaps Minecraft up to 1.21.11 ("fabric-loom") and leaves 26.x, which is not obfuscated, as it is
-    id 'fabric-loom' version '1.19.2' apply false
-    id 'net.fabricmc.fabric-loom' version '1.19.2' apply false
+    id 'fabric-loom' version '1.20.2' apply false
+    id 'net.fabricmc.fabric-loom' version '1.20.2' apply false
     // ModDevGradle: NeoForge 1.20.5 and newer, and Forge 1.17 - 1.20.1 (legacyforge, remapped to Forge's names by reobfJar)
-    id 'net.neoforged.moddev' version '2.0.148' apply false
-    id 'net.neoforged.moddev.legacyforge' version '2.0.148' apply false
+    id 'net.neoforged.moddev' version '2.0.151' apply false
+    id 'net.neoforged.moddev.legacyforge' version '2.0.151' apply false
 }
 
 // Per-version settings (loaders, their versions, Java, source overlays) from versions/<minecraft_version>.properties

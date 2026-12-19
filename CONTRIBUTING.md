@@ -17,7 +17,7 @@ cd mount-hud
 ./gradlew :common:test                                # fast: HUD layout, settings, translations
 ./gradlew build                                       # the jars of the Minecraft version in gradle.properties
 ./gradlew build -Pminecraft_version=1.20.1            # another version (any file in versions/)
-./gradlew :fabric:runClient -Pminecraft_version=26.3  # a dev client; :neoforge / :forge likewise
+./gradlew :fabric:runClient -Pminecraft_version=26.4.1  # a dev client; :neoforge / :forge likewise
 ```
 
 The in-game test (Fabric, Minecraft 1.21.4 and newer) starts the game, puts the player on a horse and checks the HUD in every setting, with screenshots in `fabric/build/run/clientGameTest/screenshots` (the `store_*` ones are 1920x1080, for the project pages). On Linux without a display, run it under `xvfb-run -a -s "-screen 0 3840x2160x24"`:
@@ -99,7 +99,7 @@ cd mount-hud
 ./gradlew :common:test                                # быстро: раскладка HUD, настройки, переводы
 ./gradlew build                                       # JAR для версии Minecraft из gradle.properties
 ./gradlew build -Pminecraft_version=1.20.1            # другая версия (любой файл из versions/)
-./gradlew :fabric:runClient -Pminecraft_version=26.3  # клиент для разработки; так же :neoforge / :forge
+./gradlew :fabric:runClient -Pminecraft_version=26.4.1  # клиент для разработки; так же :neoforge / :forge
 ```
 
 Игровой тест (Fabric, Minecraft 1.21.4 и новее) запускает игру, сажает игрока на лошадь и проверяет HUD при каждой настройке; скриншоты в `fabric/build/run/clientGameTest/screenshots` (`store_*` — 1920x1080, для страниц проекта). На Linux без дисплея запускайте его через `xvfb-run -a -s "-screen 0 3840x2160x24"`:

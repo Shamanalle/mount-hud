@@ -6,6 +6,18 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 *Все заметные изменения проекта описываются в этом файле. Каждая версия описана сначала на английском, затем на русском.*
 
+## [1.1.2] - 2026-12-19
+
+### English
+
+#### Added
+- Support for Minecraft 26.4 and 26.4.1 on Fabric (and Quilt) and NeoForge.
+
+### Русский
+
+#### Добавлено
+- Поддержка Minecraft 26.4 и 26.4.1 на Fabric (и Quilt) и NeoForge.
+
 ## [1.1.1] - 2026-11-28
 
 ### English

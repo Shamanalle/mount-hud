@@ -8,7 +8,7 @@
 Клиентский HUD для езды верхом на Forge, NeoForge и Fabric.
 
 [![Build](https://github.com/Shamanalle/mount-hud/actions/workflows/build.yml/badge.svg)](https://github.com/Shamanalle/mount-hud/actions/workflows/build.yml)
-![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20%E2%80%93%2026.3-62b47a)
+![Minecraft](https://img.shields.io/badge/Minecraft-1.16.5%20%E2%80%93%2026.4.1-62b47a)
 ![Loaders](https://img.shields.io/badge/loaders-Forge%20%7C%20NeoForge%20%7C%20Fabric%20%7C%20Quilt-d08a3e)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 
@@ -41,9 +41,9 @@ Mount HUD оставляет обе:
 
 | Файл | Загрузчик | Версии Minecraft | Примечания |
 |---|---|---|---|
-| `mount-hud-fabric-<версия>+mc1.16.5-26.3.jar` | Fabric, Quilt | 1.16.5 – 1.21.11, 26.1 – 26.3 | Fabric API не требуется; [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) необязателен (для экрана настроек) |
+| `mount-hud-fabric-<версия>+mc1.16.5-26.4.1.jar` | Fabric, Quilt | 1.16.5 – 1.21.11, 26.1 – 26.4.1 | Fabric API не требуется; [Mod Menu](https://www.curseforge.com/minecraft/mc-mods/modmenu) необязателен (для экрана настроек) |
 | `mount-hud-forge-<версия>+mc1.17.1-1.20.1.jar` | Forge, NeoForge 1.20.1 | 1.17.1 – 1.20.1 | — |
-| `mount-hud-neoforge-<версия>+mc1.20.5-26.3.jar` | NeoForge | 1.20.5 – 1.21.11, 26.1 – 26.3 | — |
+| `mount-hud-neoforge-<версия>+mc1.20.5-26.4.1.jar` | NeoForge | 1.20.5 – 1.21.11, 26.1 – 26.4.1 | — |
 
 ## Совместимость
 
